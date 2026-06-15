@@ -1,0 +1,21 @@
+server:
+  port: ${PORT:8080}
+
+github:
+  token: ${GITHUB_TOKEN}
+  webhook-secret: ${WEBHOOK_SECRET}
+  api-url: https://api.github.com
+
+gemini:
+  api-key: ${GEMINI_API_KEY}
+  model: gemini-2.5-flash
+  api-url: https://generativelanguage.googleapis.com/v1beta
+
+review:
+  max-diff-chars: 60000
+  skip-files: "*.lock,*.min.js,package-lock.json,*.svg,yarn.lock,*.jar,*.class"
+
+logging:
+  level:
+    com.reviewpilot: DEBUG
+    org.springframework.web: INFO
